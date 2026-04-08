@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page7
+  m_EditorClassIdentifier: 
+  pageId: L1-07
+  pageTitle: Containment Revision 7
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Containment Protocol Revision 7 is now active. Previous revisions delayed
+    progression but did not prevent behavioral escalation. Observed failures include
+    unscheduled zone transitions, false negatives in occupancy sensors, and delayed
+    alarm triggers in sealed corridors. Updated rules: route movement in pairs, maintain
+    line-of-sight confirmation at checkpoints, and report any mismatch between physical
+    position and camera telemetry immediately. If a space appears occupied on feed
+    but empty in person, do not enter. Withdraw and request verification team.'
+  repeatReadBodyText: 'Containment Protocol Revision 7 is now active. Previous revisions
+    delayed progression but did not prevent behavioral escalation. Observed failures
+    include unscheduled zone transitions, false negatives in occupancy sensors, and
+    delayed alarm triggers in sealed corridors. Updated rules: route movement in
+    pairs, maintain line-of-sight confirmation at checkpoints, and report any mismatch
+    between physical position and camera telemetry immediately. If a space appears
+    occupied on feed but empty in person, do not enter. Withdraw and request verification
+    team.'
+  progressiveRepeatVariants: []

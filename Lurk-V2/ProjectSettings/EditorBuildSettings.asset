@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SplashScene.unity
+    guid: 48b5d19b078394b4a8c244a79c41e0cb
+  - enabled: 1
+    path: Assets/Scenes/BootstrapScene.unity
+    guid: 1dc69670a0d74853970c1c50d521ac6b
+  - enabled: 1
+    path: Assets/Scenes/LoginScene.unity
+    guid: 949324cc6849542bd903ae5ca9ebc0c8
+  - enabled: 1
+    path: Assets/Scenes/StartScene.unity
+    guid: 0fc5cc71c9dc47244ba16c855436ebe3
+  - enabled: 1
+    path: Assets/Scenes/PlayerScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/PlayerSceneLevel2.unity
+    guid: cc8ba8870ac6ae448b21d6010a4b1f29
+  - enabled: 1
+    path: Assets/Scenes/PlayerSceneLevel3.unity
+    guid: c8eb765f8d1ad874fa20f9f95248174a
+  - enabled: 1
+    path: Assets/Scenes/TutorialScene.unity
+    guid: 048b19c13e6c38c42b90c13133a3735f
+  - enabled: 1
+    path: Assets/Scenes/ShopScene.unity
+    guid: 71a1b68d731c1f649855d4405eb703eb
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

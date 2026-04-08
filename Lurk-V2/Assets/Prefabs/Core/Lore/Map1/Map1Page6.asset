@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page6
+  m_EditorClassIdentifier: 
+  pageId: L1-06
+  pageTitle: Audio Distortion Incident
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Communications Maintenance Report: corridor microphones in Blocks C
+    and F recorded localized footsteps in intervals where no personnel or drones
+    were present. Playback includes low-frequency whisper bands embedded beneath
+    static, not audible in real time monitoring. Three staff reported hearing their
+    names from inactive channels. Diagnostics found no hardware fault across primary
+    routing. All affected operators were cleared for return after psychological screening.
+    Recommendation from oversight: avoid solo maintenance shifts in unlit sectors
+    until interference source is identified.'
+  repeatReadBodyText: 'Communications Maintenance Report: corridor microphones in
+    Blocks C and F recorded localized footsteps in intervals where no personnel or
+    drones were present. Playback includes low-frequency whisper bands embedded beneath
+    static, not audible in real time monitoring. Three staff reported hearing their
+    names from inactive channels. Diagnostics found no hardware fault across primary
+    routing. All affected operators were cleared for return after psychological screening.
+    Recommendation from oversight: avoid solo maintenance shifts in unlit sectors
+    until interference source is identified.'
+  progressiveRepeatVariants: []

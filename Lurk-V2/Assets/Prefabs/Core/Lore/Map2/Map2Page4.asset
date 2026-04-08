@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map2Page4
+  m_EditorClassIdentifier: 
+  pageId: L2-04
+  pageTitle: Noise Suppression Failure
+  stage: 2
+  requiredMonsterContext: 2
+  bodyText: 'Acoustic Suppression Trial 6 failed at minute 11. White-noise emitters
+    reduced corridor echo profiles as expected, but attraction patterns intensified
+    instead of diminishing. Entities approached active dampening arrays and remained
+    near signal nodes despite no human movement nearby. Post-trial analysis indicates
+    suppression fields may create high-contrast acoustic voids that improve target
+    discrimination rather than concealment. Recommendation: discontinue broad suppression
+    in active sectors. Controlled decoy bursts may be safer than continuous masking.'
+  repeatReadBodyText: 'Acoustic Suppression Trial 6 failed at minute 11. White-noise
+    emitters reduced corridor echo profiles as expected, but attraction patterns
+    intensified instead of diminishing. Entities approached active dampening arrays
+    and remained near signal nodes despite no human movement nearby. Post-trial analysis
+    indicates suppression fields may create high-contrast acoustic voids that improve
+    target discrimination rather than concealment. Recommendation: discontinue broad
+    suppression in active sectors. Controlled decoy bursts may be safer than continuous
+    masking.'
+  progressiveRepeatVariants: []

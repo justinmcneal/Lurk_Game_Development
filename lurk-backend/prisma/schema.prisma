@@ -1,0 +1,183 @@
+// Prisma schema for Lurk authentication
+// PostgreSQL database
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(uuid())
+  username      String   @unique
+  email         String?  @unique
+  passwordHash  String
+  displayName   String?
+  role          Role     @default(PLAYER)
+  isBanned      Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  lastLoginAt   DateTime?
+  
+  // Relations
+  refreshTokens  RefreshToken[]
+  settings       UserSettings?
+  sessions       GameSession[]     @relation("SessionHost")
+  playerSessions SessionPlayer[]
+  wallet         Wallet?
+  purchases      Purchase[]
+  inventory      PlayerInventory[]
+
+  @@index([username])
+  @@index([email])
+}
+
+model RefreshToken {
+  id          String   @id @default(uuid())
+  token       String   @unique
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  deviceId    String?  // Track which device this token belongs to
+  expiresAt   DateTime
+  createdAt   DateTime @default(now())
+  isRevoked   Boolean  @default(false)
+
+  @@index([token])
+  @@index([userId])
+}
+
+model UserSettings {
+  id              String   @id @default(uuid())
+  userId          String   @unique
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  displaySettings Json?
+  audioSettings   Json?
+  controlSettings Json?
+  updatedAt       DateTime @updatedAt
+}
+
+// For future multiplayer support
+model GameSession {
+  id          String   @id @default(uuid())
+  hostId      String
+  host        User     @relation("SessionHost", fields: [hostId], references: [id])
+  joinCode    String   @unique
+  state       SessionState @default(LOBBY)
+  maxPlayers  Int      @default(4)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  players     SessionPlayer[]
+
+  @@index([joinCode])
+}
+
+model SessionPlayer {
+  id          String   @id @default(uuid())
+  sessionId   String
+  session     GameSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  isReady     Boolean  @default(false)
+  joinedAt    DateTime @default(now())
+
+  @@unique([sessionId, userId])
+}
+
+enum Role {
+  PLAYER
+  MODERATOR
+  ADMIN
+}
+
+enum SessionState {
+  LOBBY
+  STARTING
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+// ============================================
+// BLOCKCHAIN & SHOP MODELS
+// ============================================
+
+model Wallet {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  address   String   @unique
+  nonce     String   @default(uuid())
+  isPrimary Boolean  @default(true)
+  linkedAt  DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([address])
+}
+
+model ShopItem {
+  id              String       @id @default(uuid())
+  itemId          String       @unique
+  displayName     String
+  description     String?
+  priceWei        String
+  priceEth        Float
+  isActive        Boolean      @default(true)
+  oneTimePurchase Boolean      @default(false)
+  category        ItemCategory @default(CONSUMABLE)
+  iconUrl         String?
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+
+  purchases Purchase[]
+
+  @@index([itemId])
+  @@index([isActive])
+}
+
+model Purchase {
+  id            String    @id @default(uuid())
+  userId        String
+  user          User      @relation(fields: [userId], references: [id])
+  shopItemId    String
+  shopItem      ShopItem  @relation(fields: [shopItemId], references: [id])
+  txHash        String    @unique
+  walletAddress String
+  amountWei     String
+  status        TxStatus  @default(PENDING)
+  blockNumber   Int?
+  networkId     Int       @default(11155111)
+  createdAt     DateTime  @default(now())
+  confirmedAt   DateTime?
+
+  @@index([txHash])
+  @@index([userId])
+  @@index([status])
+}
+
+model PlayerInventory {
+  id         String   @id @default(uuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itemId     String
+  quantity   Int      @default(1)
+  acquiredAt DateTime @default(now())
+
+  @@unique([userId, itemId])
+  @@index([userId])
+}
+
+enum ItemCategory {
+  CONSUMABLE
+  EQUIPMENT
+  UPGRADE
+}
+
+enum TxStatus {
+  PENDING
+  CONFIRMED
+  FAILED
+}

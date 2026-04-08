@@ -1,0 +1,367 @@
+fileFormatVersion: 2
+guid: 0f62fdceb0c5c564b81713820799aaf8
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_0_material
+    second: {fileID: 2100000, guid: e8c063065e8c5ee4db45421edb59115b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_10_material
+    second: {fileID: 2100000, guid: cfc22d8c90080f6458e70b6e14016bac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_11_material
+    second: {fileID: 2100000, guid: a4c0562bf312bbf46a9d1bfa090a2ceb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_12_material
+    second: {fileID: 2100000, guid: 167437ef28109c041bc9bdfd2e27397d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_13_material
+    second: {fileID: 2100000, guid: 48d4be2562c81d74bb5445cbd6f39c78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_14_material
+    second: {fileID: 2100000, guid: 1b61d60b328949b499e7cd50bf86f879, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_15_material
+    second: {fileID: 2100000, guid: 224943e3da4425a4e8e13b36ab43313b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_16_material
+    second: {fileID: 2100000, guid: f2fb1c1451badf648a4a274b3a1db618, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_17_material
+    second: {fileID: 2100000, guid: f217e9c8946ba9942874077cd4b66542, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_18_material
+    second: {fileID: 2100000, guid: 2ff11432fa10ee74facdb9ce22e03227, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_19_material
+    second: {fileID: 2100000, guid: 9e0d083c5a5e9c34cb778af478401bec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_1_material
+    second: {fileID: 2100000, guid: 475d044b15a879f488552e8e0a6032d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_20_material
+    second: {fileID: 2100000, guid: 371b6a1b04678474c8079643399867ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_21_material
+    second: {fileID: 2100000, guid: 72a33d2d6c9628147bea314f5d76bd16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_22_material
+    second: {fileID: 2100000, guid: 62646e3f915117f4d97e82f285318820, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_23_material
+    second: {fileID: 2100000, guid: 8ed88c713d787db4b973c61a185e52c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_24_material
+    second: {fileID: 2100000, guid: 4f626860a02e52d4f9ebbce28f71a300, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_25_material
+    second: {fileID: 2100000, guid: d7b28e5750d3c3f48b8271319bb58d9f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_2_material
+    second: {fileID: 2100000, guid: 83f6614f7b0dd694a8d76e6b60297e0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_3_material
+    second: {fileID: 2100000, guid: ee8e0a4e1bddf5645b7ac23b9d7647b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_4_material
+    second: {fileID: 2100000, guid: 306f6dacb8902cc45bbe6b27b98b1d2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_5_material
+    second: {fileID: 2100000, guid: 72f8a05d6f592ee41ab45c1ba3b31aac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_6_material
+    second: {fileID: 2100000, guid: 15d177a7452d5d64ba8320c1e0ef6c0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_7_material
+    second: {fileID: 2100000, guid: 8454c67ab56a12a448effa880ded7a59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_8_material
+    second: {fileID: 2100000, guid: 41cc0c01b95b2374e8fc04382190fb7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_9_material
+    second: {fileID: 2100000, guid: accc12c1ed503554b8578bca727fc45c, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_0_basecolor
+    second: {fileID: 2800000, guid: b6e52dd9461f8c04db2657cedd459966, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_10_basecolor
+    second: {fileID: 2800000, guid: 938aad1a79da98e46ba5598cc605368a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_11_basecolor
+    second: {fileID: 2800000, guid: 622d96c130a0b6a45ae8fb1308d8f282, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_12_basecolor
+    second: {fileID: 2800000, guid: 20bbf90e9b1eef84292e75dd80612c47, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_13_basecolor
+    second: {fileID: 2800000, guid: 34c5bd4ab17988e4e994aaf6d3e08dfe, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_14_basecolor
+    second: {fileID: 2800000, guid: 4b045fe12715ed94fa50c5770227a4e4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_15_basecolor
+    second: {fileID: 2800000, guid: 71832259be1533949880ad595161333c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_16_basecolor
+    second: {fileID: 2800000, guid: 75a8babd5108bbf4db600ac5e3a3360f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_17_basecolor
+    second: {fileID: 2800000, guid: 88348f0ce3fa2a04987e44eef57e0850, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_18_basecolor
+    second: {fileID: 2800000, guid: 286d55366afd691408098b8ba781511d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_19_basecolor
+    second: {fileID: 2800000, guid: f74631334f5a0c64fb2f6c4da1b5bf0e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_1_basecolor
+    second: {fileID: 2800000, guid: 91f2f48373b42e74e9fa1380729120bb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_20_basecolor
+    second: {fileID: 2800000, guid: ca445d4d9c9545740801392c4d3f85e8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_21_basecolor
+    second: {fileID: 2800000, guid: fa17f09d86ae5c34388ddcd9e1c916b4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_22_basecolor
+    second: {fileID: 2800000, guid: 1d0636b5b507f20478306e37e0bd637d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_23_basecolor
+    second: {fileID: 2800000, guid: 654b5e951eadd134ab7f62fbc8bc86c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_24_basecolor
+    second: {fileID: 2800000, guid: a265dd4c7ff7c7b45920c3a55c144dab, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_25_basecolor
+    second: {fileID: 2800000, guid: 126a959a50c5b394fad9aa709d5c2922, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_2_basecolor
+    second: {fileID: 2800000, guid: 77789ae7141d8b1419e689b6e2eb8d44, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_3_basecolor
+    second: {fileID: 2800000, guid: cf2cb5c9b2ff43e47938a0e79721ede0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_4_basecolor
+    second: {fileID: 2800000, guid: 53d933f6dd486584da592d04b482e4d3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_5_basecolor
+    second: {fileID: 2800000, guid: 106f4d9aee819b046bdbf55e900fd98f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_6_basecolor
+    second: {fileID: 2800000, guid: 1035a49045abd98498294533950c434f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_7_basecolor
+    second: {fileID: 2800000, guid: f5835f6ae26bc7c4c892818ad7e04f43, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_8_basecolor
+    second: {fileID: 2800000, guid: e33d6613adc8ab34d821e391a9b2dfad, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: OxygenTanksinlockboxessegmented_tripo_part_9_basecolor
+    second: {fileID: 2800000, guid: 03d2b22e433c1764fa8f2edb9118541a, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

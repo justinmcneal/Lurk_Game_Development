@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map3Page5
+  m_EditorClassIdentifier: 
+  pageId: L3-05
+  pageTitle: Final Directive (Redacted)
+  stage: 3
+  requiredMonsterContext: -1
+  bodyText: '[REDACTED COMMAND FRAGMENT] If this message reaches field personnel,
+    understand the objective changed before your deployment. Retrieval operations
+    were maintained to preserve movement through controlled sectors and continue
+    behavior mapping under real stress. Oxygen quotas were retained for compliance
+    pressure. You were not sent to uncover the cause. You were sent to remain observable.
+    If the profile lock has formed, extraction probability is considered non-viable.
+    Continue movement as long as possible.'
+  repeatReadBodyText: '[REDACTED COMMAND FRAGMENT] If this message reaches field
+    personnel, understand the objective changed before your deployment. Retrieval
+    operations were maintained to preserve movement through controlled sectors and
+    continue behavior mapping under real stress. Oxygen quotas were retained for
+    compliance pressure. You were not sent to uncover the cause. You were sent to
+    remain observable. If the profile lock has formed, extraction probability is
+    considered non-viable. Continue movement as long as possible.'
+  progressiveRepeatVariants: []

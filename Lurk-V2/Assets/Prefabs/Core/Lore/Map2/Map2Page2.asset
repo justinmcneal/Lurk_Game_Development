@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map2Page2
+  m_EditorClassIdentifier: 
+  pageId: L2-02
+  pageTitle: Specimen Taxonomy Addendum
+  stage: 2
+  requiredMonsterContext: 2
+  bodyText: 'Taxonomy Update: current classifications are behavior-based, not anatomical.
+    Class V responds to acoustic disturbance and appears to triangulate movement
+    through resonance changes. Class O remains visually dormant during direct observation
+    but relocates during observer lapse intervals. Class L exhibits delayed pursuit
+    onset followed by high persistence once target lock is inferred. Hybrid overlap
+    remains possible. Warning: classes are operational labels and do not imply fixed
+    boundaries. Subject behaviors have crossed prior definitions under stress testing.'
+  repeatReadBodyText: 'Taxonomy Update: current classifications are behavior-based,
+    not anatomical. Class V responds to acoustic disturbance and appears to triangulate
+    movement through resonance changes. Class O remains visually dormant during direct
+    observation but relocates during observer lapse intervals. Class L exhibits delayed
+    pursuit onset followed by high persistence once target lock is inferred. Hybrid
+    overlap remains possible. Warning: classes are operational labels and do not
+    imply fixed boundaries. Subject behaviors have crossed prior definitions under
+    stress testing.'
+  progressiveRepeatVariants: []

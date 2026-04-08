@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map3Page1
+  m_EditorClassIdentifier: 
+  pageId: L3-01
+  pageTitle: Reopened Corridor Marker
+  stage: 3
+  requiredMonsterContext: -1
+  bodyText: 'Maintenance Notice: this corridor has been reopened under emergency
+    routing. Historical path data no longer matches current occupancy risk. Spaces
+    previously designated low-threat now show repeated anomaly signatures during
+    blackout intervals. Personnel are advised to treat all familiar routes as unverified
+    terrain. If you have crossed this corridor before, that experience is no longer
+    predictive. The environment is not repeating. It is updating.'
+  repeatReadBodyText: 'Maintenance Notice: this corridor has been reopened under
+    emergency routing. Historical path data no longer matches current occupancy risk.
+    Spaces previously designated low-threat now show repeated anomaly signatures
+    during blackout intervals. Personnel are advised to treat all familiar routes
+    as unverified terrain. If you have crossed this corridor before, that experience
+    is no longer predictive. The environment is not repeating. It is updating.'
+  progressiveRepeatVariants: []

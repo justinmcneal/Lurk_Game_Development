@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page5
+  m_EditorClassIdentifier: 
+  pageId: L1-05
+  pageTitle: Specimen Handling Sheet A
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Specimen Group A does not respond to standard biological stimuli. Movement
+    appears correlated with external perception variables rather than chemical or
+    thermal triggers. Preliminary tests suggest response thresholds linked to sound
+    pressure and directed attention. Visual contact may alter behavior latency. Recommended
+    handling posture: low light, reduced speech, no sudden movement, no direct prolonged
+    observation unless under controlled trial conditions. Conventional restraint
+    systems are unreliable. Repeat: these entities are not to be interpreted as passive
+    organisms. They are adaptive systems with unknown perception logic.'
+  repeatReadBodyText: 'Specimen Group A does not respond to standard biological stimuli.
+    Movement appears correlated with external perception variables rather than chemical
+    or thermal triggers. Preliminary tests suggest response thresholds linked to
+    sound pressure and directed attention. Visual contact may alter behavior latency.
+    Recommended handling posture: low light, reduced speech, no sudden movement,
+    no direct prolonged observation unless under controlled trial conditions. Conventional
+    restraint systems are unreliable. Repeat: these entities are not to be interpreted
+    as passive organisms. They are adaptive systems with unknown perception logic.'
+  progressiveRepeatVariants: []

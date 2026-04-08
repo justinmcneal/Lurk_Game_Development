@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map2Page5
+  m_EditorClassIdentifier: 
+  pageId: L2-05
+  pageTitle: Contradictory Incident Pair (A)
+  stage: 2
+  requiredMonsterContext: 2
+  bodyText: 'Official Incident Summary: no containment breach occurred in Helix Wing
+    Four on cycle 4421. Alarm activation was traced to operator error during routine
+    calibration. Security footage confirmed all restricted zones remained sealed
+    and clear. Affected personnel were treated for stress response and returned to
+    standard duty. Public report classification: non-critical systems event. No environmental
+    hazard identified. No specimen movement confirmed.'
+  repeatReadBodyText: 'Official Incident Summary: no containment breach occurred
+    in Helix Wing Four on cycle 4421. Alarm activation was traced to operator error
+    during routine calibration. Security footage confirmed all restricted zones remained
+    sealed and clear. Affected personnel were treated for stress response and returned
+    to standard duty. Public report classification: non-critical systems event. No
+    environmental hazard identified. No specimen movement confirmed.'
+  progressiveRepeatVariants: []

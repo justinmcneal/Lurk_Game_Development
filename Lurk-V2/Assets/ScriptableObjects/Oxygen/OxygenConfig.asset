@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57ef6bec407b3437d9a8f1392f1a9356, type: 3}
+  m_Name: OxygenConfig
+  m_EditorClassIdentifier: 
+  startOxygenSeconds: 300
+  maxOxygenSeconds: 600
+  drainPerSecond: 1
+  quotaTanksRequired: 5
+  map2QuotaTanksRequired: 8
+  map3QuotaTanksRequired: 10
+  map2StartOxygenBonusSeconds: 120
+  map3StartOxygenBonusSeconds: 180
+  map2SceneName: PlayerSceneLevel2
+  map3SceneName: PlayerSceneLevel3
+  tankAddSeconds: 30

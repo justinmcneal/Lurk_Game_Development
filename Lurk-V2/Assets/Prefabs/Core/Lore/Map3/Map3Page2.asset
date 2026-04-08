@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map3Page2
+  m_EditorClassIdentifier: 
+  pageId: L3-02
+  pageTitle: Pursuit Correlation Sheet
+  stage: 3
+  requiredMonsterContext: -1
+  bodyText: 'Correlation Analysis: dual-contact events show coordinated pressure
+    without direct inter-entity interference. Class V responses force movement through
+    noise-reactive lanes while Class O transition windows increase in adjacent blind
+    sectors. Combined behavior produces corridor compression around mobile targets.
+    This is not random overlap. It resembles layered interception. Recommendation
+    for field teams: assume one contact drives you while the other waits where you
+    will look away.'
+  repeatReadBodyText: 'Correlation Analysis: dual-contact events show coordinated
+    pressure without direct inter-entity interference. Class V responses force movement
+    through noise-reactive lanes while Class O transition windows increase in adjacent
+    blind sectors. Combined behavior produces corridor compression around mobile
+    targets. This is not random overlap. It resembles layered interception. Recommendation
+    for field teams: assume one contact drives you while the other waits where you
+    will look away.'
+  progressiveRepeatVariants: []

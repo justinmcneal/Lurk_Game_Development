@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2c9cf31550f25b44a8421184a3e97e7, type: 3}
+  m_Name: Item_Metal_Scrap
+  m_EditorClassIdentifier: 
+  itemId: scrap_metal
+  icon: {fileID: 21300000, guid: 2d53624a6715d834cba7b0d092b43956, type: 3}
+  itemPrefab: {fileID: 321480936956859677, guid: da5afb30f78558c43bd5e7c3114efb44, type: 3}

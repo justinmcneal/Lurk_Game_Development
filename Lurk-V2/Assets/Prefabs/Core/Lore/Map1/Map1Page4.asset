@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page4
+  m_EditorClassIdentifier: 
+  pageId: L1-04
+  pageTitle: 'Clearance Memo: Restricted Samples'
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Internal Security Notice: effective immediately, all findings from Sectors
+    Nine through Twelve are reclassified under restricted research authority. Distribution
+    of imaging, sensor logs, and specimen notes outside authorized teams is prohibited.
+    Unauthorized discussion of signal-reactive structures is considered protocol
+    breach. Medical evaluations citing visual anomalies will be processed internally
+    and removed from general records. This order is not punitive; it is containment
+    of unverified data during active assessment. Personnel are reminded that rumor
+    propagation constitutes operational risk.'
+  repeatReadBodyText: 'Internal Security Notice: effective immediately, all findings
+    from Sectors Nine through Twelve are reclassified under restricted research authority.
+    Distribution of imaging, sensor logs, and specimen notes outside authorized teams
+    is prohibited. Unauthorized discussion of signal-reactive structures is considered
+    protocol breach. Medical evaluations citing visual anomalies will be processed
+    internally and removed from general records. This order is not punitive; it is
+    containment of unverified data during active assessment. Personnel are reminded
+    that rumor propagation constitutes operational risk.'
+  progressiveRepeatVariants: []

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map2Page6
+  m_EditorClassIdentifier: 
+  pageId: L2-06
+  pageTitle: Contradictory Incident Pair (B)
+  stage: 2
+  requiredMonsterContext: 2
+  bodyText: 'Unredacted Internal Addendum, same cycle: Wing Four breach confirmed
+    at 03:14 local. Three independent cameras captured transit across sealed threshold
+    with no door cycle event. Two responders disappeared between Junction E and Med
+    Bay corridor. One responder returned, non-verbal, with recorder repeating phrase:
+    ''it moved when we checked the tape.'' Security report amended under restricted
+    channel. Public incident summary replaced by calibration narrative per command
+    directive.'
+  repeatReadBodyText: 'Unredacted Internal Addendum, same cycle: Wing Four breach
+    confirmed at 03:14 local. Three independent cameras captured transit across sealed
+    threshold with no door cycle event. Two responders disappeared between Junction
+    E and Med Bay corridor. One responder returned, non-verbal, with recorder repeating
+    phrase: ''it moved when we checked the tape.'' Security report amended under
+    restricted channel. Public incident summary replaced by calibration narrative
+    per command directive.'
+  progressiveRepeatVariants: []

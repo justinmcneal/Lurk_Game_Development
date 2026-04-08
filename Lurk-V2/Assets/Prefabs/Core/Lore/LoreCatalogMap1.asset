@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17fd2ddf15a6ce045a0dd5d97de687e7, type: 3}
+  m_Name: LoreCatalogMap1
+  m_EditorClassIdentifier: 
+  pages:
+  - {fileID: 11400000, guid: 96f156e8118c40c47936f728e4ba2c64, type: 2}
+  - {fileID: 11400000, guid: 73d90006bd689714a8e448913d13c26c, type: 2}
+  - {fileID: 11400000, guid: e23216133ce1153439ee23143a1ca106, type: 2}
+  - {fileID: 11400000, guid: 2b7d278797712294d947c0fa7b318d7c, type: 2}
+  - {fileID: 11400000, guid: a537802976abb944e943c30221c2174a, type: 2}
+  - {fileID: 11400000, guid: d7cffbf8fe21bd64fafe42fc34819977, type: 2}
+  - {fileID: 11400000, guid: 4673a22ed7a37a34f8a079e4df104f57, type: 2}
+  - {fileID: 11400000, guid: 4e1dfd78e457c8341800e90e87157ade, type: 2}

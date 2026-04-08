@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &628050819770656844
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 103.9181
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.383
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -24.147
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      propertyPath: m_Name
+      value: scrap_metal
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2081852742446183539}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5112728823579048517}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 23729276525cb5f47af077839717c66c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 899782759432417212}
+  m_SourcePrefab: {fileID: 100100000, guid: 23729276525cb5f47af077839717c66c, type: 3}
+--- !u!1 &321480936956859677 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 23729276525cb5f47af077839717c66c, type: 3}
+  m_PrefabInstance: {fileID: 628050819770656844}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2081852742446183539
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321480936956859677}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1755889687519732568, guid: 23729276525cb5f47af077839717c66c, type: 3}
+--- !u!114 &5112728823579048517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321480936956859677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cf7e7897e50143deb34a0ec0436cbe7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DisplayName: MetalScrapBall
+  IsPickable: 1
+  persistentId: 
+--- !u!114 &899782759432417212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321480936956859677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c928d9f687a364f0e946532625cfa4ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  data: {fileID: 11400000, guid: 2881c020b2d644dcbab2b2e444a1efce, type: 2}
+  staggerDurationSeconds: 0.35
+  durabilityHits: -1
+  autoAssignRemoteDurability: 1
+  remoteAutoDurabilityHits: 8
+  attackAudioSource: {fileID: 0}
+  sfxMixerGroup: {fileID: 7562626677827491296, guid: 95339d0b50e498249be294b943d4be1b, type: 2}
+  hitSfx: {fileID: 8300000, guid: b1e889feec6aa174eb09c589d92fe591, type: 3}
+  hitSfxVolume: 0.8
+  worldImpactSfx: {fileID: 8300000, guid: d2aa228acd2b6be418245d964dd87e0c, type: 3}
+  worldImpactVolume: 0.9
+  minWorldImpactSpeed: 1
+  maxWorldImpactSpeed: 8
+  worldImpactCooldown: 0.12

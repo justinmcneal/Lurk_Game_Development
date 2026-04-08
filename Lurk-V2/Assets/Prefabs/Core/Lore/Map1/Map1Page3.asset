@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page3
+  m_EditorClassIdentifier: 
+  pageId: L1-03
+  pageTitle: Subsurface Irregularity Log
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Excavation Team Delta reports non-geologic structures at 2.3 kilometers
+    below Sector Nine. Material composition is unknown. Surfaces produce weak signal
+    emissions that increase when approached by personnel. Primary anomaly appears
+    to alter visual geometry under repeated observation; contour scans do not match
+    direct camera feeds. Samples recovered from adjacent cavities exhibit no isotopic
+    profile in current database. Initial interpretation: artifact-like formations
+    of unknown origin. Access has been restricted pending deeper analysis. Incident
+    severity elevated from Geological Irregularity to Controlled Discovery Protocol.'
+  repeatReadBodyText: 'Excavation Team Delta reports non-geologic structures at 2.3
+    kilometers below Sector Nine. Material composition is unknown. Surfaces produce
+    weak signal emissions that increase when approached by personnel. Primary anomaly
+    appears to alter visual geometry under repeated observation; contour scans do
+    not match direct camera feeds. Samples recovered from adjacent cavities exhibit
+    no isotopic profile in current database. Initial interpretation: artifact-like
+    formations of unknown origin. Access has been restricted pending deeper analysis.
+    Incident severity elevated from Geological Irregularity to Controlled Discovery
+    Protocol.'
+  progressiveRepeatVariants: []

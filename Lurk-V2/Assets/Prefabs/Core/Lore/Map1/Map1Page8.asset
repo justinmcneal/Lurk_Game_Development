@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8a5a591f7a7103449e3a91aa0b344b9, type: 3}
+  m_Name: Map1Page8
+  m_EditorClassIdentifier: 
+  pageId: L1-08
+  pageTitle: Evacuation Queue Fragment
+  stage: 1
+  requiredMonsterContext: 1
+  bodyText: 'Evacuation Channel Fragment, recovered from local cache: ''Priority
+    lane compromised. Repeat, priority lane compromised. We are rerouting through
+    Maintenance Spine but doors are cycling without command. If you hear movement
+    behind you, do not turn unless instructed. Keep breathing steady. Keep comms
+    open. We are not losing anyone else to blind corners. If your line drops, continue
+    to Beacon Two and do not stop for visual contact. Do not answer voices over static.
+    They are repeating us now.'
+  repeatReadBodyText: 'Evacuation Channel Fragment, recovered from local cache: ''Priority
+    lane compromised. Repeat, priority lane compromised. We are rerouting through
+    Maintenance Spine but doors are cycling without command. If you hear movement
+    behind you, do not turn unless instructed. Keep breathing steady. Keep comms
+    open. We are not losing anyone else to blind corners. If your line drops, continue
+    to Beacon Two and do not stop for visual contact. Do not answer voices over static.
+    They are repeating us now.'
+  progressiveRepeatVariants: []

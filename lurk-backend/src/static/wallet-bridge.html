@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L.U.R.K Wallet Bridge</title>
+  <style>
+    :root {
+      --bg: #0b1118;
+      --panel: #141f2b;
+      --panel-soft: #1a2734;
+      --text: #e8edf2;
+      --muted: #9db0c2;
+      --ok: #1ea672;
+      --warn: #f6b73d;
+      --bad: #d45b5b;
+      --border: #284057;
+      --btn: #1f5d8f;
+      --btn-hover: #2674b0;
+      --btn-alt: #2a3340;
+      --btn-alt-hover: #37485d;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #17273a 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .panel {
+      width: min(680px, 96vw);
+      border: 1px solid var(--border);
+      background: linear-gradient(180deg, var(--panel) 0%, var(--panel-soft) 100%);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      letter-spacing: 0.4px;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .details {
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 10px;
+      padding: 5px 0;
+      font-size: 14px;
+    }
+
+    .row span:first-child {
+      color: var(--muted);
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    button {
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: var(--btn);
+      color: #fff;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    button:hover {
+      background: var(--btn-hover);
+    }
+
+    button.alt {
+      background: var(--btn-alt);
+    }
+
+    button.alt:hover {
+      background: var(--btn-alt-hover);
+    }
+
+    button:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+    }
+
+    .status {
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      font-size: 14px;
+      background: rgba(0, 0, 0, 0.2);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .status.ok {
+      border-color: rgba(30, 166, 114, 0.55);
+      color: #c9f3e4;
+    }
+
+    .status.warn {
+      border-color: rgba(246, 183, 61, 0.55);
+      color: #ffe8b5;
+    }
+
+    .status.bad {
+      border-color: rgba(212, 91, 91, 0.55);
+      color: #ffd0d0;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>L.U.R.K Desktop Wallet Bridge</h1>
+    <p>Use a browser wallet or WalletConnect QR, then return to the desktop game to continue.</p>
+
+    <section class="details">
+      <div class="row"><span>Session</span><span id="sessionId" class="mono">Loading...</span></div>
+      <div class="row"><span>Mode</span><span id="modeText">Loading...</span></div>
+      <div class="row"><span>Network</span><span id="networkText">Loading...</span></div>
+      <div class="row"><span>Expires</span><span id="expiresText">Loading...</span></div>
+      <div class="row" id="txToRow" hidden><span>To</span><span id="toText" class="mono"></span></div>
+      <div class="row" id="txValueRow" hidden><span>Value (wei)</span><span id="valueText" class="mono"></span></div>
+    </section>
+
+    <div class="actions">
+      <button id="browserWalletBtn">Use Browser Wallet</button>
+      <button id="walletConnectBtn" class="alt">Use WalletConnect QR</button>
+      <button id="refreshBtn" class="alt">Refresh Session</button>
+    </div>
+
+    <div id="statusBox" class="status">Waiting for session details...</div>
+  </main>
+
+  <script src="https://unpkg.com/@walletconnect/ethereum-provider@2.17.0/dist/index.umd.min.js"></script>
+  <script>
+    const sessionIdEl = document.getElementById('sessionId');
+    const modeTextEl = document.getElementById('modeText');
+    const networkTextEl = document.getElementById('networkText');
+    const expiresTextEl = document.getElementById('expiresText');
+    const toTextEl = document.getElementById('toText');
+    const valueTextEl = document.getElementById('valueText');
+    const txToRow = document.getElementById('txToRow');
+    const txValueRow = document.getElementById('txValueRow');
+    const statusBox = document.getElementById('statusBox');
+    const browserWalletBtn = document.getElementById('browserWalletBtn');
+    const walletConnectBtn = document.getElementById('walletConnectBtn');
+    const refreshBtn = document.getElementById('refreshBtn');
+
+    const query = new URLSearchParams(window.location.search);
+    const sessionId = query.get('sessionId');
+    const sessionToken = query.get('token');
+
+    let sessionData = null;
+
+    function setStatus(message, kind = '') {
+      statusBox.className = `status ${kind}`.trim();
+      statusBox.textContent = message;
+    }
+
+    async function apiGet(url) {
+      const response = await fetch(url);
+      const json = await response.json();
+
+      if (!response.ok || !json.success) {
+        throw new Error(json.error || 'Request failed.');
+      }
+
+      return json.data;
+    }
+
+    async function apiPost(url, body) {
+      const response = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const json = await response.json();
+
+      if (!response.ok || !json.success) {
+        throw new Error(json.error || 'Request failed.');
+      }
+
+      return json.data;
+    }
+
+    async function reportFail(errorMessage) {
+      if (!sessionId || !sessionToken) return;
+
+      try {
+        await fetch(`/api/wallet/bridge/session/${encodeURIComponent(sessionId)}/fail`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            token: sessionToken,
+            error: String(errorMessage || 'Wallet action failed'),
+          }),
+        });
+      } catch (_error) {
+        // Ignore fail-report transport issues.
+      }
+    }
+
+    function mapNetworkLabel(networkId) {
+      if (networkId === 11155111) return 'Sepolia (11155111)';
+      return `Chain ${networkId}`;
+    }
+
+    function renderSession() {
+      sessionIdEl.textContent = sessionData.sessionId;
+      modeTextEl.textContent = sessionData.type === 'CONNECT' ? 'Link Wallet (sign message)' : 'Send Purchase Transaction';
+      networkTextEl.textContent = mapNetworkLabel(Number(sessionData.networkId || 0));
+      expiresTextEl.textContent = new Date(sessionData.expiresAt).toLocaleString();
+
+      if (sessionData.type === 'TX') {
+        txToRow.hidden = false;
+        txValueRow.hidden = false;
+        toTextEl.textContent = sessionData.to || '';
+        valueTextEl.textContent = sessionData.valueWei || '';
+      } else {
+        txToRow.hidden = true;
+        txValueRow.hidden = true;
+      }
+
+      if (!sessionData.walletConnectProjectId) {
+        walletConnectBtn.disabled = true;
+        walletConnectBtn.title = 'WALLETCONNECT_PROJECT_ID is missing in backend .env';
+      } else {
+        walletConnectBtn.disabled = false;
+        walletConnectBtn.title = '';
+      }
+    }
+
+    async function loadSession() {
+      if (!sessionId || !sessionToken) {
+        setStatus('Missing sessionId/token in URL.', 'bad');
+        browserWalletBtn.disabled = true;
+        walletConnectBtn.disabled = true;
+        return;
+      }
+
+      setStatus('Loading wallet session...', 'warn');
+      try {
+        const data = await apiGet(
+          `/api/wallet/bridge/session/${encodeURIComponent(sessionId)}?token=${encodeURIComponent(sessionToken)}`
+        );
+        sessionData = data;
+        renderSession();
+        setStatus('Ready. Choose a wallet option below.', 'ok');
+      } catch (error) {
+        setStatus(`Session error: ${error.message}`, 'bad');
+        browserWalletBtn.disabled = true;
+        walletConnectBtn.disabled = true;
+      }
+    }
+
+    async function ensureExpectedNetwork(provider) {
+      const networkId = Number(sessionData.networkId || 0);
+      if (!networkId) return;
+
+      const expectedChainHex = `0x${networkId.toString(16)}`;
+      const currentChainId = await provider.request({ method: 'eth_chainId' });
+      if (String(currentChainId).toLowerCase() === expectedChainHex.toLowerCase()) {
+        return;
+      }
+
+      await provider.request({
+        method: 'wallet_switchEthereumChain',
+        params: [{ chainId: expectedChainHex }],
+      });
+    }
+
+    async function connectWithBrowserWallet() {
+      if (!window.ethereum) {
+        throw new Error('No browser wallet provider found. Install MetaMask extension or use WalletConnect QR.');
+      }
+
+      const provider = window.ethereum;
+      const accounts = await provider.request({ method: 'eth_requestAccounts' });
+      if (!accounts || accounts.length === 0) {
+        throw new Error('No wallet account selected.');
+      }
+
+      await ensureExpectedNetwork(provider);
+      return { provider, account: accounts[0] };
+    }
+
+    async function connectWithWalletConnect() {
+      const factory = window.WalletConnectEthereumProvider || window.EthereumProvider;
+      if (!factory || typeof factory.init !== 'function') {
+        throw new Error('WalletConnect provider script failed to load.');
+      }
+
+      if (!sessionData.walletConnectProjectId) {
+        throw new Error('WalletConnect is not configured on the backend (missing WALLETCONNECT_PROJECT_ID).');
+      }
+
+      const provider = await factory.init({
+        projectId: sessionData.walletConnectProjectId,
+        chains: [Number(sessionData.networkId || 11155111)],
+        showQrModal: true,
+        methods: ['eth_sendTransaction', 'personal_sign', 'eth_sign'],
+        events: ['chainChanged', 'accountsChanged'],
+      });
+
+      const accounts = await provider.enable();
+      if (!accounts || accounts.length === 0) {
+        throw new Error('No wallet account selected through WalletConnect.');
+      }
+
+      await ensureExpectedNetwork(provider);
+      return { provider, account: accounts[0] };
+    }
+
+    async function executeSession(provider, account) {
+      if (sessionData.type === 'CONNECT') {
+        if (!sessionData.message) {
+          throw new Error('Bridge session is missing signing message.');
+        }
+
+        setStatus('Requesting signature...', 'warn');
+        const signature = await provider.request({
+          method: 'personal_sign',
+          params: [sessionData.message, account],
+        });
+
+        await apiPost(
+          `/api/wallet/bridge/session/${encodeURIComponent(sessionId)}/connect-complete`,
+          {
+            token: sessionToken,
+            address: account,
+            signature,
+          }
+        );
+
+        setStatus('Wallet linked successfully. Return to the game window.', 'ok');
+        return;
+      }
+
+      if (sessionData.type === 'TX') {
+        if (!sessionData.to || !sessionData.valueWei) {
+          throw new Error('Bridge session is missing transaction details.');
+        }
+
+        let valueHex = '0x0';
+        try {
+          valueHex = `0x${BigInt(sessionData.valueWei).toString(16)}`;
+        } catch (_error) {
+          throw new Error('Invalid wei amount in bridge session.');
+        }
+
+        setStatus('Requesting transaction confirmation...', 'warn');
+        const txHash = await provider.request({
+          method: 'eth_sendTransaction',
+          params: [
+            {
+              from: account,
+              to: sessionData.to,
+              value: valueHex,
+            },
+          ],
+        });
+
+        await apiPost(
+          `/api/wallet/bridge/session/${encodeURIComponent(sessionId)}/tx-complete`,
+          {
+            token: sessionToken,
+            address: account,
+            txHash,
+          }
+        );
+
+        setStatus('Transaction submitted. Return to the game window.', 'ok');
+        return;
+      }
+
+      throw new Error('Unsupported session type.');
+    }
+
+    async function runWalletFlow(mode) {
+      browserWalletBtn.disabled = true;
+      walletConnectBtn.disabled = true;
+      refreshBtn.disabled = true;
+
+      try {
+        const wallet =
+          mode === 'walletconnect'
+            ? await connectWithWalletConnect()
+            : await connectWithBrowserWallet();
+
+        const shortAddress = `${wallet.account.slice(0, 6)}...${wallet.account.slice(-4)}`;
+        setStatus(`Connected: ${shortAddress}. Continuing...`, 'warn');
+        await executeSession(wallet.provider, wallet.account);
+      } catch (error) {
+        const message = error && error.message ? error.message : String(error || 'Wallet flow failed.');
+        setStatus(`Wallet flow failed: ${message}`, 'bad');
+        await reportFail(message);
+      } finally {
+        browserWalletBtn.disabled = false;
+        walletConnectBtn.disabled = !sessionData || !sessionData.walletConnectProjectId;
+        refreshBtn.disabled = false;
+      }
+    }
+
+    browserWalletBtn.addEventListener('click', () => runWalletFlow('browser'));
+    walletConnectBtn.addEventListener('click', () => runWalletFlow('walletconnect'));
+    refreshBtn.addEventListener('click', () => loadSession());
+
+    loadSession();
+  </script>
+</body>
+</html>

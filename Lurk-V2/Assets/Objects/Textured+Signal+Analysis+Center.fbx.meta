@@ -1,0 +1,387 @@
+fileFormatVersion: 2
+guid: 377cd024bf454424cb327d62c80cbe5d
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_0_material
+    second: {fileID: 2100000, guid: 431cdf4ded9dc2f41aa92ac39f9e4464, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_10_material
+    second: {fileID: 2100000, guid: 0e061320422106342b5a29b2c436d179, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_11_material
+    second: {fileID: 2100000, guid: 39c2e0cfc76dd9c458355f71de3dd28f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_12_material
+    second: {fileID: 2100000, guid: d78405f56978e0d4bb4f4dc98fa3803e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_13_material
+    second: {fileID: 2100000, guid: d13dacc07b846154ab293aa0b95dcb45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_14_material
+    second: {fileID: 2100000, guid: b1890edfe38051244860a649669a0a35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_15_material
+    second: {fileID: 2100000, guid: 92594f6e584af0640ac3eef33451978b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_16_material
+    second: {fileID: 2100000, guid: 6325dec3dcb05f548afa355ecaf0847d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_17_material
+    second: {fileID: 2100000, guid: 61dfc3c0888e7c3409fc29b0eea6dba9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_18_material
+    second: {fileID: 2100000, guid: 3eae3bbcd0f37e14985dab691bdc3c58, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_19_material
+    second: {fileID: 2100000, guid: 94d7da46a11131c43b1ea496940b533f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_1_material
+    second: {fileID: 2100000, guid: 583c848d00a04334a91d33f6dde11f87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_20_material
+    second: {fileID: 2100000, guid: 505e98807699b0c488cde4161dfb72ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_21_material
+    second: {fileID: 2100000, guid: 6fbcfe9553857444eba51e9f1ade2936, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_22_material
+    second: {fileID: 2100000, guid: b1f37fb882532c8409d539974b8ff6a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_23_material
+    second: {fileID: 2100000, guid: 7dcf97c24fe86cf41a04b411308c9b7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_24_material
+    second: {fileID: 2100000, guid: 53d8d18f4a1a78040b3523cfe7056eba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_25_material
+    second: {fileID: 2100000, guid: 3ce63f7ef56ba2f40954a14db3243a8e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_26_material
+    second: {fileID: 2100000, guid: 3e10d7494b087814e8408c138d029e8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_27_material
+    second: {fileID: 2100000, guid: 206e64419511fee4ab042ecc56b19511, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_2_material
+    second: {fileID: 2100000, guid: bd70662d734eec746aeb121b6ed1b83e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_3_material
+    second: {fileID: 2100000, guid: 9681a2017341a44499c56545132f80ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_4_material
+    second: {fileID: 2100000, guid: 0492c381f707e154c9142329a47348e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_5_material
+    second: {fileID: 2100000, guid: 69d4c61d5f3d1684fafc53f66dd28cd9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_6_material
+    second: {fileID: 2100000, guid: 445c725ae896c914bb484e62791fbafe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_7_material
+    second: {fileID: 2100000, guid: e7d60d552f708a64fa1093ca3f60421c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_8_material
+    second: {fileID: 2100000, guid: 5c2ba06564f3ecb42b1c0ec772690bdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tripo_part_9_material
+    second: {fileID: 2100000, guid: dde76a1a4a2d92546840a48ac97a1ade, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_0_basecolor
+    second: {fileID: 2800000, guid: bbcb22086b8913e49975f47a54dcdd1a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_10_basecolor
+    second: {fileID: 2800000, guid: d5538421efd57dd4c8e9944c3a540a03, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_11_basecolor
+    second: {fileID: 2800000, guid: 4283362fa7291bb45849373088b1b4cc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_12_basecolor
+    second: {fileID: 2800000, guid: 13e57727c1ee7dd4882d8414affa2418, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_13_basecolor
+    second: {fileID: 2800000, guid: deaab9a301b80fd42949456e284c2e54, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_14_basecolor
+    second: {fileID: 2800000, guid: f86cd555326594041a37da7f185d3c04, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_15_basecolor
+    second: {fileID: 2800000, guid: a362acdb490148044905a4ebd66ae710, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_16_basecolor
+    second: {fileID: 2800000, guid: 7e39b41878abeae43b32b00a7b7e438c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_17_basecolor
+    second: {fileID: 2800000, guid: 55888c5d209a8b644a5f34d414f0cb5a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_18_basecolor
+    second: {fileID: 2800000, guid: b395a085cf385f84fbcf0947d1320211, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_19_basecolor
+    second: {fileID: 2800000, guid: cc090fafdb0391e4bac4a74fedb3bc7e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_1_basecolor
+    second: {fileID: 2800000, guid: 0ede3cd3fefb6ca4e98c5a9df13d26e8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_20_basecolor
+    second: {fileID: 2800000, guid: c02662416022c0143b1709ebff90160b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_21_basecolor
+    second: {fileID: 2800000, guid: 109381fa38f2347478d6f0e50098f7b0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_22_basecolor
+    second: {fileID: 2800000, guid: 9b0aae1b4c5f9a24a8323b28f652c9c0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_23_basecolor
+    second: {fileID: 2800000, guid: c65467af6b8bc6148bff2acd0a121604, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_24_basecolor
+    second: {fileID: 2800000, guid: 939aecf1b6eba7142a802e9e0ed43cdd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_25_basecolor
+    second: {fileID: 2800000, guid: 33614de73dae8e7488342459df1a2b82, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_26_basecolor
+    second: {fileID: 2800000, guid: 8c4ceb211e39d314591e6b764cc10890, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_27_basecolor
+    second: {fileID: 2800000, guid: 064c3bf04ce287f4d8494a09b10886a7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_2_basecolor
+    second: {fileID: 2800000, guid: f719bab2d15968445973f5395f3fad88, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_3_basecolor
+    second: {fileID: 2800000, guid: 3d936a9f546e7c34284fe030ff349b88, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_4_basecolor
+    second: {fileID: 2800000, guid: 3366cf4919a1df743a2354004484f6d8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_5_basecolor
+    second: {fileID: 2800000, guid: f9bc1d81676eb8c43aadcc2212802121, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_6_basecolor
+    second: {fileID: 2800000, guid: f650b659f40615044a8e709302376232, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_7_basecolor
+    second: {fileID: 2800000, guid: bdf32a671bc9a3c418f81b4b76958040, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_8_basecolor
+    second: {fileID: 2800000, guid: ff4daebc80abf5d46b082b5c826319cd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Textured+Signal+Analysis+Center_tripo_part_9_basecolor
+    second: {fileID: 2800000, guid: 718cdf5aadac5ae498b3923c5551f551, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
